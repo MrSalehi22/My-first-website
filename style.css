@@ -1,0 +1,88 @@
+:root {
+    --bg-color: #f0f2f5;
+    --card-bg: white;
+    --text-color: #333;
+    --btn-color: #007bff;
+}
+
+/* برای حالت تاریک */
+.dark-mode {
+    --bg-color: #1a1a1a;
+    --card-bg: #2d2d2d;
+    --text-color: #ffffff;
+    --btn-color: #4da3ff;
+}
+
+body {
+    font-family: 'Vazirmatn', sans-serif;
+    background-color: var(--bg-color); /* استفاده از متغیر */
+    color: var(--text-color);
+    transition: background-color 0.3s, color 0.3s;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.profile-card {
+    background-color: var(--card-bg); /* استفاده از متغیر */
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    text-align: center;
+    width: 300px;
+    transition: transform 0.3s, background-color 0.3s;
+}
+
+.profile-card:hover {
+    transform: translateY(-10px); /* کارت ۱۰ پیکسل به بالا می‌رود */
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2); /* سایه کمی عمیق‌تر می‌شود */
+}
+
+/* دکمه تم */
+#theme-toggle {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    padding: 10px;
+    cursor: pointer;
+}
+
+/* استایل عکس */
+.profile-card img {
+    border-radius: 50%;
+    margin-bottom: 15px;
+}
+
+/* استایل دکمه */
+.profile-card button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.profile-card button:hover {
+    background-color: #0056b3;
+}
+
+
+
+.social-links {
+    margin-top: 15px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+.social-links a {
+    text-decoration: none;
+    color: #555;
+    font-size: 14px;
+    border: 1px solid #ddd;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
